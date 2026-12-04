@@ -1,35 +1,35 @@
 # Playlist status
 
-Updated: 2026-12-03T17:14:50+00:00
+Updated: 2026-12-04T09:37:19+00:00
 
-- Working channels: **7815**
-- Working streams (with backups kept): **10368**
-- Countries: **173**
+- Working channels: **7858**
+- Working streams (with backups kept): **10456**
+- Countries: **174**
 
 | Country | Working channels |
 |---|---|
-| United States (US) | 1463 |
-| India (IN) | 753 |
+| United States (US) | 1462 |
+| India (IN) | 755 |
+| Russia (RU) | 308 |
 | Germany (DE) | 306 |
-| Russia (RU) | 292 |
-| Dominican Republic (DO) | 221 |
-| Italy (IT) | 198 |
-| Romania (RO) | 192 |
-| Brazil (BR) | 176 |
-| Chile (CL) | 176 |
-| Spain (ES) | 166 |
-| France (FR) | 158 |
-| Peru (PE) | 152 |
+| Dominican Republic (DO) | 211 |
+| Italy (IT) | 200 |
+| Romania (RO) | 195 |
+| Brazil (BR) | 178 |
+| Chile (CL) | 178 |
+| Spain (ES) | 167 |
+| France (FR) | 162 |
+| Peru (PE) | 151 |
 | Sweden (SE) | 143 |
-| Argentina (AR) | 140 |
-| Poland (PL) | 135 |
-| United Kingdom (UK) | 127 |
-| Turkiye (TR) | 124 |
-| Netherlands (NL) | 106 |
-| Mexico (MX) | 105 |
-| Canada (CA) | 102 |
+| Argentina (AR) | 138 |
+| Poland (PL) | 137 |
+| United Kingdom (UK) | 129 |
+| Turkiye (TR) | 126 |
+| Netherlands (NL) | 109 |
+| Mexico (MX) | 104 |
+| Canada (CA) | 101 |
 | Hungary (HU) | 100 |
-| Colombia (CO) | 96 |
-| China (CN) | 87 |
-| Vietnam (VN) | 87 |
+| Colombia (CO) | 97 |
+| China (CN) | 90 |
+| Vietnam (VN) | 89 |
 | Czech Republic (CZ) | 82 |

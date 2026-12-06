@@ -97,6 +97,8 @@ https://stream.ntktv.ua/s/ntk/ntk.m3u8
 https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="NovosilkyTV.ua" tvg-name="Novosilky TV" tvg-logo="" tvg-country="UA" group-title="Movies",Novosilky TV [720p]
 https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
+#EXTINF:-1 tvg-id="OTV.ua" tvg-name="OTV" tvg-logo="" tvg-country="UA" group-title="General",OTV [576p]
+https://stream.otv.ua/memfs/028e5947-073f-4b4e-a47f-70e59ca3ee36.m3u8
 #EXTINF:-1 tvg-id="ObshchestvennoeNezavisimoeTelevidenie.ua" tvg-name="Obshchestvennoe Nezavisimoe Televidenie" tvg-logo="" tvg-country="UA" group-title="News",Obshchestvennoe Nezavisimoe Televidenie [576p]
 http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
 #EXTINF:-1 tvg-id="OrbitaTV.ua" tvg-name="Orbita TV" tvg-logo="" tvg-country="UA" group-title="General",Orbita TV [360p]
@@ -109,6 +111,9 @@ https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
 http://91.194.79.46:8081/stream1/channel1/playlist.m3u8
 #EXTINF:-1 tvg-id="PixelTV.ua" tvg-name="Pixel TV" tvg-logo="" tvg-country="UA" group-title="Kids",Pixel TV [720p]
 https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
+#EXTINF:-1 tvg-id="PravdaTUTLviv.ua" tvg-name="PravdaTUT Lviv" tvg-logo="" tvg-country="UA" group-title="General",PravdaTUT Lviv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47//playlist.php?id=pravda_lviv
 #EXTINF:-1 tvg-id="RAZ3International.ua" tvg-name="RAZ 3 International" tvg-logo="" tvg-country="UA" group-title="General",RAZ 3 International
 https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RadaTV.ua" tvg-name="Rada TV" tvg-logo="" tvg-country="UA" group-title="Legislative",Rada TV [720p]
@@ -148,3 +153,6 @@ http://194.213.121.1:4321/udp/228.0.3.173:1234
 http://194.213.121.1:4321/udp/228.0.3.175:1234
 #EXTINF:-1 tvg-id="UTravel.ua" tvg-name="U Travel" tvg-logo="" tvg-country="UA" group-title="Travel",U Travel
 http://194.213.121.1:4321/udp/228.0.0.42:1234
+#EXTINF:-1 tvg-id="ViasatKinoAction.ua" tvg-name="Viasat Kino Action" tvg-logo="" tvg-country="UA" group-title="Movies",Viasat Kino Action
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47/playlist.php?id=viasat_action

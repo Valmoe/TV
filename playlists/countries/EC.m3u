@@ -17,12 +17,14 @@ https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8
 https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8
 #EXTINF:-1 tvg-id="EcotelTV.ec" tvg-name="Ecotel TV" tvg-logo="" tvg-country="EC" group-title="News",Ecotel TV [720p]
 https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
-#EXTINF:-1 tvg-id="EcuadorTV.ec" tvg-name="Ecuador TV" tvg-logo="" tvg-country="EC" group-title="General",Ecuador TV
-https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
+#EXTINF:-1 tvg-id="EcuadorTV.ec" tvg-name="Ecuador TV" tvg-logo="" tvg-country="EC" group-title="General",Ecuador TV [720p]
+http://186.33.57.100:8000/play/a19h/index.m3u8
 #EXTINF:-1 tvg-id="Ecuavisa.ec" tvg-name="Ecuavisa" tvg-logo="" tvg-country="EC" group-title="General",Ecuavisa [1080p]
-https://redirector.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8
+http://186.33.57.100:8000/play/a2cl/index.m3u8
 #EXTINF:-1 tvg-id="EducaTV.ec" tvg-name="Educa TV" tvg-logo="" tvg-country="EC" group-title="Education",Educa TV [720p]
 https://avm.ecuamedia.net/educatv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="ElCanaldelFutbol.ec" tvg-name="El Canal del Futbol" tvg-logo="" tvg-country="EC" group-title="Sports",El Canal del Futbol [576p]
+http://186.33.57.100:8000/play/a2bk/index.m3u8
 #EXTINF:-1 tvg-id="FMMundo.ec" tvg-name="FM Mundo" tvg-logo="" tvg-country="EC" group-title="Music",FM Mundo [1080p]
 https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
 #EXTINF:-1 tvg-id="Gamavision.ec" tvg-name="Gamavision" tvg-logo="" tvg-country="EC" group-title="General",Gamavision [1080p]
@@ -42,8 +44,7 @@ https://loretotv.moxapps.shop/live/QFM7KYOlxWd47ybXB3Z1u2P13Py1/index.m3u8
 #EXTINF:-1 tvg-id="MagicaTv.ec" tvg-name="Magica Tv" tvg-logo="" tvg-country="EC" group-title="Entertainment",Magica Tv [1080p]
 https://magicatv.4pu.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MakroDigitalTelevision.ec" tvg-name="MakroDigital Television" tvg-logo="" tvg-country="EC" group-title="Entertainment",MakroDigital Television [1080p]
-#EXTVLCOPT:http-referrer=https://makrodigitaltelevision.com
-https://makrodigitaltv.makrodigital.com/makrodigitaltelevision/iptv/playlist.m3u8
+http://205.235.6.29:8000/play/a0wp/index.m3u8
 #EXTINF:-1 tvg-id="Manavision.ec" tvg-name="Manavision" tvg-logo="" tvg-country="EC" group-title="Culture",Manavision [480p]
 https://play.once.net.ec/play/Ily2oYdd3E1fi9wK2zORoRovFU9P5xM0g3CNVK2MT0M/.m3u8
 #EXTINF:-1 tvg-id="MarcaTV.ec" tvg-name="Marca TV" tvg-logo="" tvg-country="EC" group-title="General",Marca TV [1080p]
@@ -62,26 +63,34 @@ https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8
 https://live.tvcontrolcp.com:1936/puruwatv/puruwatv/playlist.m3u8
 #EXTINF:-1 tvg-id="RTRTV.ec" tvg-name="RTRTV" tvg-logo="" tvg-country="EC" group-title="General",RTRTV [1080p]
 https://tv3ecuador.site/hls/stream/index.m3u8
-#EXTINF:-1 tvg-id="RTS.ec" tvg-name="RTS" tvg-logo="" tvg-country="EC" group-title="General",RTS [720p]
-http://157.100.248.242:8080/RTSHD/index.m3u8
+#EXTINF:-1 tvg-id="RTS.ec" tvg-name="RTS" tvg-logo="" tvg-country="EC" group-title="General",RTS [1080p]
+http://186.33.57.100:8000/play/a19l/index.m3u8
+#EXTINF:-1 tvg-id="RTU.ec" tvg-name="RTU" tvg-logo="" tvg-country="EC" group-title="News",RTU [1080p]
+http://186.33.57.100:8000/play/a22c/index.m3u8
 #EXTINF:-1 tvg-id="RTV.ec" tvg-name="RTV" tvg-logo="" tvg-country="EC" group-title="General",RTV [720p]
 https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8
 #EXTINF:-1 tvg-id="RadioBonita1067.ec" tvg-name="Radio Bonita 106.7" tvg-logo="" tvg-country="EC" group-title="Music",Radio Bonita 106.7 [720p]
 https://cloudvideo.servers10.com:8081/8154/index.m3u8
 #EXTINF:-1 tvg-id="RadioCuencaEstereo.ec" tvg-name="Radio Cuenca Estereo" tvg-logo="" tvg-country="EC" group-title="Music",Radio Cuenca Estereo [720p]
 https://eu1.servers10.com:8081/8074/index.m3u8
+#EXTINF:-1 tvg-id="RadioMonumentalTV.ec" tvg-name="Radio Monumental TV" tvg-logo="" tvg-country="EC" group-title="Music",Radio Monumental TV [720p]
+https://cloud37.ecuatel.com/monumentaltv/live/manifest.m3u8
+#EXTINF:-1 tvg-id="RedTVEVentanas.ec" tvg-name="Red TVE Ventanas" tvg-logo="" tvg-country="EC" group-title="General",Red TVE Ventanas [432p]
+https://s2.tvdatta.com:3825/live/redtvelive.m3u8
 #EXTINF:-1 tvg-id="SonoOndaTV.ec" tvg-name="Sono Onda TV" tvg-logo="" tvg-country="EC" group-title="General",Sono Onda TV [720p]
 https://live.obslivestream.com/sonoondatv/index.m3u8
 #EXTINF:-1 tvg-id="StudioPlusTV.ec" tvg-name="Studio + TV" tvg-logo="" tvg-country="EC" group-title="General",Studio + TV [1080p]
 https://vd01.streaminghd.net.ar:3113/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="TCTelevision.ec" tvg-name="TC Television" tvg-logo="" tvg-country="EC" group-title="General",TC Television [1080p]
+http://186.33.57.100:8000/play/a2bn/index.m3u8
 #EXTINF:-1 tvg-id="TVColorCanal36.ec" tvg-name="TV Color Canal 36" tvg-logo="" tvg-country="EC" group-title="General",TV Color Canal 36 [720p]
 https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8
 #EXTINF:-1 tvg-id="TVLegislativa.ec" tvg-name="TV Legislativa" tvg-logo="" tvg-country="EC" group-title="Legislative",TV Legislativa [1080p]
 https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVUniversalEcuador.ec" tvg-name="TV Universal Ecuador" tvg-logo="" tvg-country="EC" group-title="Religious",TV Universal Ecuador [720p]
 https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8
-#EXTINF:-1 tvg-id="TVC.ec" tvg-name="TVC" tvg-logo="" tvg-country="EC" group-title="General",TVC [720p]
-http://157.100.248.242:8080/TVCHD/index.m3u8
+#EXTINF:-1 tvg-id="TVC.ec" tvg-name="TVC" tvg-logo="" tvg-country="EC" group-title="General",TVC [1080p]
+http://186.33.57.100:8000/play/a19k/index.m3u8
 #EXTINF:-1 tvg-id="Teleamazonas.ec" tvg-name="Teleamazonas" tvg-logo="" tvg-country="EC" group-title="General",Teleamazonas [1080p]
 http://45.224.97.181:9999/Teleamazonas/index.m3u8
 #EXTINF:-1 tvg-id="Telemar.ec" tvg-name="Telemar" tvg-logo="" tvg-country="EC" group-title="General",Telemar [720p]

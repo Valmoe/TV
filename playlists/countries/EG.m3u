@@ -23,7 +23,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d4724
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
 #EXTINF:-1 tvg-id="Mazzika.eg" tvg-name="Mazzika" tvg-logo="" tvg-country="EG" group-title="Music",Mazzika [576p]
 http://149.100.11.235:8080/Mazzika/index.m3u8
-#EXTINF:-1 tvg-id="NogoumFMTV.eg" tvg-name="NogoumFMTV" tvg-logo="" tvg-country="EG" group-title="Music",NogoumFMTV [672p]
-https://nogoumtv.nrpstream.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="NileDrama.eg" tvg-name="Nile Drama" tvg-logo="" tvg-country="EG" group-title="Movies",Nile Drama [576p]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://entv.dz/
+http://185.9.2.18/chid_352/index.m3u8
 #EXTINF:-1 tvg-id="WatanTV.eg" tvg-name="Watan TV" tvg-logo="" tvg-country="EG" group-title="General",Watan TV [1080p]
 https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8

@@ -1,35 +1,35 @@
 # Playlist status
 
-Updated: 2026-12-11T05:38:14+00:00
+Updated: 2026-12-11T23:08:20+00:00
 
-- Working channels: **7883**
-- Working streams (with backups kept): **10502**
+- Working channels: **7869**
+- Working streams (with backups kept): **10484**
 - Countries: **173**
 
 | Country | Working channels |
 |---|---|
 | United States (US) | 1487 |
-| India (IN) | 750 |
-| Russia (RU) | 297 |
-| Germany (DE) | 296 |
-| Dominican Republic (DO) | 207 |
-| Italy (IT) | 204 |
-| Spain (ES) | 195 |
+| India (IN) | 749 |
+| Germany (DE) | 297 |
+| Russia (RU) | 295 |
+| Dominican Republic (DO) | 208 |
+| Italy (IT) | 200 |
 | Romania (RO) | 190 |
-| Chile (CL) | 176 |
-| Brazil (BR) | 175 |
-| France (FR) | 162 |
+| Chile (CL) | 178 |
+| Brazil (BR) | 176 |
+| Spain (ES) | 173 |
+| France (FR) | 163 |
+| Peru (PE) | 152 |
 | Sweden (SE) | 143 |
-| Peru (PE) | 142 |
-| Poland (PL) | 142 |
-| Argentina (AR) | 138 |
+| Argentina (AR) | 139 |
+| Poland (PL) | 133 |
 | Turkiye (TR) | 133 |
-| United Kingdom (UK) | 131 |
-| Colombia (CO) | 113 |
+| United Kingdom (UK) | 132 |
+| Colombia (CO) | 112 |
 | Netherlands (NL) | 108 |
-| Mexico (MX) | 101 |
+| Mexico (MX) | 105 |
+| Hungary (HU) | 101 |
 | Canada (CA) | 100 |
-| Hungary (HU) | 100 |
 | Vietnam (VN) | 96 |
-| China (CN) | 93 |
+| China (CN) | 92 |
 | Czech Republic (CZ) | 82 |

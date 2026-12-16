@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="MBC5.ae" tvg-name="MBC 5" tvg-logo="" tvg-country="AE" group-title="Family",MBC 5 [1080p]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+#EXTINF:-1 tvg-id="OSNFamily.ae" tvg-name="OSN Family" tvg-logo="" tvg-country="AE" group-title="Family",OSN Family [1080p]
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
 #EXTINF:-1 tvg-id="DiemaFamily.bg" tvg-name="Diema Family" tvg-logo="" tvg-country="BG" group-title="Family",Diema Family
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a047
@@ -24,10 +26,6 @@ https://streamer1.streamhost.org/salive/GMItvfh/playlist.m3u8
 https://video1.getstreamhosting.com:1936/8398/8398/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalIPe.pe" tvg-name="Canal IPe" tvg-logo="" tvg-country="PE" group-title="Family",Canal IPe [720p]
 http://187.102.210.46/IPE/index.m3u8
-#EXTINF:-1 tvg-id="ActiveFamily.pl" tvg-name="Active Family" tvg-logo="" tvg-country="PL" group-title="Family",Active Family [1080i]
-http://92.114.85.87:8010/play/a00p/index.m3u8
-#EXTINF:-1 tvg-id="CANALPlus360.pl" tvg-name="CANAL+ 360" tvg-logo="" tvg-country="PL" group-title="Family",CANAL+ 360 [576i]
-http://92.114.85.87:8019/play/a003/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAFamily.ru" tvg-name="ANTENNA Family" tvg-logo="" tvg-country="RU" group-title="Family",ANTENNA Family
 https://live.antenna-tv.com/dlya-semi/index.m3u8
 #EXTINF:-1 tvg-id="STS.ru" tvg-name="STS" tvg-logo="" tvg-country="RU" group-title="Family",STS [576p]
@@ -46,11 +44,9 @@ https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveryFamily.us" tvg-name="Discovery Family" tvg-logo="" tvg-country="US" group-title="Family",Discovery Family [720p]
 https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
 #EXTINF:-1 tvg-id="DoveChannel.us" tvg-name="Dove Channel" tvg-logo="" tvg-country="US" group-title="Family",Dove Channel [1080p]
-https://linear-896.frequency.stream/dist/cineverse/896/hls/master/playlist.m3u8
+https://linear-896.frequency.stream/mt/vizio/896/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="EstrellaGames.us" tvg-name="Estrella Games" tvg-logo="" tvg-country="US" group-title="Entertainment",Estrella Games [1080p]
-https://amg00567-amg00567c1-firetv-us-4124.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Freeform.us" tvg-name="Freeform" tvg-logo="" tvg-country="US" group-title="Family",Freeform [720p]
-https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTUzODk4NjYzODB9
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellagames-distrotv/playlist.m3u8
 #EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us" tvg-name="HBO Family Latin America" tvg-logo="" tvg-country="US" group-title="Family",HBO Family Latin America [1080p]
 http://45.171.64.30:6060/play/a00k/index.m3u8
 #EXTINF:-1 tvg-id="PositivTV.us" tvg-name="Positiv TV" tvg-logo="" tvg-country="US" group-title="Family",Positiv TV [1080p]

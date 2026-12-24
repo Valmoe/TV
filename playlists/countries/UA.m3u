@@ -107,6 +107,9 @@ https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
 http://91.194.79.46:8081/stream1/channel1/playlist.m3u8
 #EXTINF:-1 tvg-id="PixelTV.ua" tvg-name="Pixel TV" tvg-logo="" tvg-country="UA" group-title="Kids",Pixel TV [720p]
 https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
+#EXTINF:-1 tvg-id="PravdaTUTLviv.ua" tvg-name="PravdaTUT Lviv" tvg-logo="" tvg-country="UA" group-title="General",PravdaTUT Lviv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47//playlist.php?id=pravda_lviv
 #EXTINF:-1 tvg-id="RAZ3International.ua" tvg-name="RAZ 3 International" tvg-logo="" tvg-country="UA" group-title="General",RAZ 3 International
 https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RadaTV.ua" tvg-name="Rada TV" tvg-logo="" tvg-country="UA" group-title="Legislative",Rada TV [720p]

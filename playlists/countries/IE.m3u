@@ -3,8 +3,24 @@
 #EXTVLCOPT:http-user-agent=Win64
 #EXTVLCOPT:http-referrer=https://www.cula4.com
 http://41.180.140.146:4200/bysid/2106
+#EXTINF:-1 tvg-id="DublinCommunityTelevision.ie" tvg-name="Dublin Community Television" tvg-logo="" tvg-country="IE" group-title="General",Dublin Community Television [1080p]
+https://cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/47cfde4b-281f-95a7-09e3-f353130ce3f6/master.m3u8
 #EXTINF:-1 tvg-id="F1Channel.ie" tvg-name="F1 Channel" tvg-logo="" tvg-country="IE" group-title="Sports",F1 Channel [1080p]
 https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="OireachtasTV.ie" tvg-name="Oireachtas TV" tvg-logo="" tvg-country="IE" group-title="Legislative",Oireachtas TV [720p]
+https://oirtv.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom1.ie" tvg-name="Oireachtas TV Committee Room 1" tvg-logo="" tvg-country="IE" group-title="Legislative",Oireachtas TV Committee Room 1 [720p]
+https://cr1.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom2.ie" tvg-name="Oireachtas TV Committee Room 2" tvg-logo="" tvg-country="IE" group-title="Legislative",Oireachtas TV Committee Room 2 [720p]
+https://cr2.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom3.ie" tvg-name="Oireachtas TV Committee Room 3" tvg-logo="" tvg-country="IE" group-title="Legislative",Oireachtas TV Committee Room 3 [720p]
+https://cr3.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom4.ie" tvg-name="Oireachtas TV Committee Room 4" tvg-logo="" tvg-country="IE" group-title="Legislative",Oireachtas TV Committee Room 4 [720p]
+https://cr4.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVDailEireann.ie" tvg-name="Oireachtas TV Dail Eireann" tvg-logo="" tvg-country="IE" group-title="Legislative",Oireachtas TV Dail Eireann [720p]
+https://dail.oireachtas.ie/hls.m3u8
+#EXTINF:-1 tvg-id="OireachtasTVSeanadEireann.ie" tvg-name="Oireachtas TV Seanad Eireann" tvg-logo="" tvg-country="IE" group-title="Legislative",Oireachtas TV Seanad Eireann [720p]
+https://seanad.oireachtas.ie/hls.m3u8
 #EXTINF:-1 tvg-id="PremierSports1.ie" tvg-name="Premier Sports 1" tvg-logo="" tvg-country="IE" group-title="Sports",Premier Sports 1 [1080p]
 http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
 #EXTINF:-1 tvg-id="PremierSports2.ie" tvg-name="Premier Sports 2" tvg-logo="" tvg-country="IE" group-title="Sports",Premier Sports 2 [720p]

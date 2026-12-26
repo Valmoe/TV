@@ -9,8 +9,6 @@ https://cdn2.invivo.bg/codehealth_test/index.m3u8
 https://eu1.servers10.com:8081/ceacom/index.m3u8
 #EXTINF:-1 tvg-id="Bravo.ca" tvg-name="Bravo" tvg-logo="" tvg-country="CA" group-title="Entertainment",Bravo [1080p]
 http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8
-#EXTINF:-1 tvg-id="Wapp.cl" tvg-name="Wapp" tvg-logo="" tvg-country="CL" group-title="Lifestyle",Wapp [720p]
-https://stream.wapptv.cl/video/index.m3u8
 #EXTINF:-1 tvg-id="CCTV12.cn" tvg-name="CCTV-12" tvg-logo="" tvg-country="CN" group-title="Lifestyle",CCTV-12 [720p]
 http://74.91.26.218:82/live/cctv12hd.m3u8
 #EXTINF:-1 tvg-id="CCTVHealth.cn" tvg-name="CCTV-Health" tvg-logo="" tvg-country="CN" group-title="Lifestyle",CCTV-Health [1080p]
@@ -77,7 +75,7 @@ http://88.212.7.14/live/tlc_hungary/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/parpika_hun/index.m3u8
 #EXTINF:-1 tvg-id="SaliraTV.id" tvg-name="Salira TV" tvg-logo="" tvg-country="ID" group-title="Culture",Salira TV [720p]
-https://live.salira.tv/p/3870/hybrid/play.m3u8
+https://live.salira.tv:3870/stream/play.m3u8
 #EXTINF:-1 tvg-id="Beautyz.il" tvg-name="Beautyz" tvg-logo="" tvg-country="IL" group-title="Lifestyle",Beautyz
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="FreeTVLifestyle.il" tvg-name="FreeTV Lifestyle" tvg-logo="" tvg-country="IL" group-title="Lifestyle",FreeTV Lifestyle [1080p]
@@ -183,7 +181,7 @@ https://tv.ihypnosis.org.uk/live/index.m3u8
 #EXTINF:-1 tvg-id="30ALuxeLifeDiscovered.us" tvg-name="30A Luxe Life Discovered" tvg-logo="" tvg-country="US" group-title="Lifestyle",30A Luxe Life Discovered [720p]
 https://30a-tv.com/feeds/vidaa/luxelife.m3u8
 #EXTINF:-1 tvg-id="AntiquesRoadTrip.us" tvg-name="Antiques Road Trip" tvg-logo="" tvg-country="US" group-title="Lifestyle",Antiques Road Trip [1080p]
-https://amg02333-pbs-amg02333c1-samsung-au-1253.playouts.now.amagi.tv/PBSD-AntiquesRoadTripSF-samsung/playlist.m3u8
+https://amg02333-pbs-amg02333c9-firetv-us-4249.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AspireTVLife.us" tvg-name="Aspire TV Life" tvg-logo="" tvg-country="US" group-title="Lifestyle",Aspire TV Life [1080p]
 https://uptv-aspiretvlife-klowdtv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BBCHomeGarden.us" tvg-name="BBC Home & Garden" tvg-logo="" tvg-country="US" group-title="Lifestyle",BBC Home & Garden [1080p]
@@ -239,8 +237,10 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-name="TLC Latin America" tvg-logo="" tvg-country="US" group-title="Lifestyle",TLC Latin America [1080p]
 http://38.250.174.39:8199/play/a02r/index.m3u8
 #EXTINF:-1 tvg-id="TheDesignNetwork.us" tvg-name="The Design Network" tvg-logo="" tvg-country="US" group-title="Lifestyle",The Design Network [1080p]
-https://amg00441-amg00441c1-xumo-us-5144.playouts.now.amagi.tv/playlist.m3u8
+https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist/amg00441-thedesignnetworkllcfast-thedesignnetwork-rakutenus/playlist.m3u8
 #EXTINF:-1 tvg-id="TheJamieOliverChannel.us" tvg-name="The Jamie Oliver Channel" tvg-logo="" tvg-country="US" group-title="Lifestyle",The Jamie Oliver Channel [1080p]
 https://jamieoliver-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PlousTV.ve" tvg-name="Plous TV" tvg-logo="" tvg-country="VE" group-title="Lifestyle",Plous TV [1080p]
 https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8
+#EXTINF:-1 tvg-id="HTVCWomen.vn" tvg-name="HTVC Women" tvg-logo="" tvg-country="VN" group-title="Lifestyle",HTVC Women [720p]
+https://dethich.pw/htvcphunu/index.m3u8

@@ -96,6 +96,10 @@ https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8
 https://932y4273djv8-hls-live.mariatvcdn.it/teleradiopace3/d2274c22e9ee09eb2eda01ed0496f8f5.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="ManasTV.kg" tvg-name="Manas TV" tvg-logo="" tvg-country="KG" group-title="Education",Manas TV [1080p]
 http://212.42.111.152:8080/hls/manas.m3u8
+#EXTINF:-1 tvg-id="EBCGeneralEducation.kh" tvg-name="EBC General Education" tvg-logo="" tvg-country="KH" group-title="Education",EBC General Education [720p]
+https://iptv.ebc.edu.kh/iptv/channel/1.m3u8
+#EXTINF:-1 tvg-id="EBCLifelongLearning.kh" tvg-name="EBC Lifelong Learning" tvg-logo="" tvg-country="KH" group-title="Education",EBC Lifelong Learning [720p]
+https://iptv.ebc.edu.kh/iptv/channel/2.m3u8
 #EXTINF:-1 tvg-id="OneTVESchoolCambodia.kh" tvg-name="One TV E-School Cambodia" tvg-logo="" tvg-country="KH" group-title="Education",One TV E-School Cambodia [1080p]
 http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8
 #EXTINF:-1 tvg-id="TVK2.kh" tvg-name="TVK 2" tvg-logo="" tvg-country="KH" group-title="Education",TVK 2 [720p]
@@ -105,7 +109,7 @@ https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="RyongnamsanTelevision.kp" tvg-name="Ryongnamsan Television" tvg-logo="" tvg-country="KP" group-title="Education",Ryongnamsan Television [1080i]
 https://live.koryocdn.org/ryongnamsan/index.m3u8
 #EXTINF:-1 tvg-id="EBS1TV.kr" tvg-name="EBS 1TV" tvg-logo="" tvg-country="KR" group-title="Education",EBS 1TV [400p]
-https://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8
+https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
 #EXTINF:-1 tvg-id="EBS2TV.kr" tvg-name="EBS 2TV" tvg-logo="" tvg-country="KR" group-title="Education",EBS 2TV [400p]
 https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
 #EXTINF:-1 tvg-id="EBSEnglish.kr" tvg-name="EBS English" tvg-logo="" tvg-country="KR" group-title="Education",EBS English [400p]
@@ -177,8 +181,6 @@ https://cdn-live.dltv.ac.th/dltv08.m3u8
 https://cdn-live.dltv.ac.th/dltv09.m3u8
 #EXTINF:-1 tvg-id="RChannel.th" tvg-name="R Channel" tvg-logo="" tvg-country="TH" group-title="Education",R Channel
 http://180.180.243.239/streams/3/hls
-#EXTINF:-1 tvg-id="Yaslyk.tm" tvg-name="Yaslyk" tvg-logo="" tvg-country="TM" group-title="Education",Yaslyk [406p]
-https://alpha.tv.online.tm/legacyhls/ch002.m3u8
 #EXTINF:-1 tvg-id="AgroTV.tr" tvg-name="Agro TV" tvg-logo="" tvg-country="TR" group-title="Outdoor",Agro TV [1080p]
 https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
 #EXTINF:-1 tvg-id="CiftciTV.tr" tvg-name="Ciftci TV" tvg-logo="" tvg-country="TR" group-title="Education",Ciftci TV [720p]
@@ -234,7 +236,7 @@ https://livestream.telvue.com/nashuanh2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/pla
 #EXTINF:-1 tvg-id="NatickEducationChannel.us" tvg-name="Natick Education Channel" tvg-logo="" tvg-country="US" group-title="Education",Natick Education Channel [720p]
 https://livestream.telvue.com/natickpegasus1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="PBS.us" tvg-name="PBS" tvg-logo="" tvg-country="US" group-title="Education",PBS [1080p]
-https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8
+https://kviedt2.lls.pbs.org/kviedt2-hls.m3u8
 #EXTINF:-1 tvg-id="PBSKids.us" tvg-name="PBS Kids" tvg-logo="" tvg-country="US" group-title="Education",PBS Kids [720p]
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
 #EXTINF:-1 tvg-id="PBSKidsAlaska.us" tvg-name="PBS Kids Alaska" tvg-logo="" tvg-country="US" group-title="Education",PBS Kids Alaska [1080p]
@@ -258,7 +260,7 @@ https://livestream.telvue.com/templeuni1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/pl
 #EXTINF:-1 tvg-id="UCTV.us" tvg-name="UCTV" tvg-logo="" tvg-country="US" group-title="Education",UCTV [720p]
 https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="WorldChannel.us" tvg-name="World Channel" tvg-logo="" tvg-country="US" group-title="Education",World Channel [1080p]
-https://world.lls.pbs.org/index.m3u8
+https://wgtvdt3.lls.pbs.org/wgtvdt3-cmaf-hls.m3u8
 #EXTINF:-1 tvg-id="Colombeia.ve" tvg-name="Colombeia" tvg-logo="" tvg-country="VE" group-title="Education",Colombeia [576p]
 http://200.59.191.177:8000/play/a0la/index.m3u8
 #EXTINF:-1 tvg-id="Vive.ve" tvg-name="Vive" tvg-logo="" tvg-country="VE" group-title="Education",Vive [576p]
@@ -268,4 +270,4 @@ https://live.canthotv.vn/cs2/live.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="HTV4.vn" tvg-name="HTV4" tvg-logo="" tvg-country="VN" group-title="Education",HTV4 [720p]
 https://dethich.pw/htv4/index.m3u8
 #EXTINF:-1 tvg-id="WildEarth.za" tvg-name="WildEarth" tvg-logo="" tvg-country="ZA" group-title="Outdoor",WildEarth [1080p]
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8
+https://wildearth-ono.amagi.tv/playlist/amg01290-wildearth-oando/playlist.m3u8
